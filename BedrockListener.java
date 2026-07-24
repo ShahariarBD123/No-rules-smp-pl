@@ -47,23 +47,6 @@ public class BedrockListener implements Listener {
 
         // Remove Bedrock
         block.setType(Material.AIR);
-    }    private boolean isVoidBedrock(Block block) {
-
-        int minY = block.getWorld().getMinHeight();
-
-        // If this Bedrock is on the lowest build height,
-        // protect it.
-        if (block.getY() == minY) {
-            return true;
-        }
-
-        Block below = block.getRelative(0, -1, 0);
-
-        if (below.getY() < minY) {
-            return true;
-        }
-
-        return false;
     }private boolean isVoidBedrock(Block block) {
 
     int minY = block.getWorld().getMinHeight();
