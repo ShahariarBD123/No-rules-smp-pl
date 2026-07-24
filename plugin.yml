@@ -1,0 +1,11 @@
+name: BedrockBreaker
+version: 1.0.0
+main: me.shahariar.bedrockbreaker.BedrockBreaker
+api-version: '1.21'
+author: ShahariarBD
+description: Break Bedrock by hand with Void protection.
+
+permissions:
+  bedrockbreaker.break:
+    description: Allows breaking Bedrock.
+    default: true
